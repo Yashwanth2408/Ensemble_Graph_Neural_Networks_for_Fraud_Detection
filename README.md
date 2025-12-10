@@ -65,30 +65,3 @@ If you find this code useful, please cite our work:
   publisher={GitHub}
 }
 ```
-
-```
-
----
-
-### **Part 2: The Research Paper Abstract**
-*Use this as the foundation for your paper. It emphasizes the "Novelty" required for publication.*
-
-**Title:**
-**Ensemble Temporal Graph Neural Networks: A Unified Framework for Robust Anomaly Detection in Dynamic Heterogeneous Graphs**
-
-**Abstract:**
-Anomaly detection in high-velocity networks—ranging from financial transaction logs to supply chain dependencies—presents a dual challenge: identifying structural irregularities in graph topology while capturing temporal shifts in node behavior. Traditional approaches typically isolate these dimensions, utilizing either static Graph Neural Networks (GNNs) or sequence models (RNNs), thereby failing to detect complex, evolving fraud rings.
-
-In this paper, we introduce **ET-GNN (Ensemble Temporal GNN)**, a lightweight (321K parameter) architecture that unifies spatial and temporal representation learning. We propose a novel ensemble mechanism that integrates **GraphSAGE** for inductive neighborhood aggregation, **Graph Attention Networks (GAT)** for importance weighting, and **Transformers** for modeling long-range temporal dependencies.
-
-We evaluate ET-GNN across four distinct domains: Cybersecurity, Finance, Insurance, and Supply Chain. Experimental results demonstrate that ET-GNN achieves an **AUC-ROC of 93.48%** and **Precision of 92.42%**, outperforming state-of-the-art baselines by **4-10%**. Furthermore, our ablation studies confirm that the ensemble approach offers superior robustness against adversarial attacks compared to single-architecture models.
-
-**Keywords:** Graph Neural Networks, Anomaly Detection, Temporal Graphs, Transformer, Fraud Detection.
-
----
-
-### **Next Step for You:**
-1.  **Create the Repo:** Initialize `Ensemble-Temporal-Graph-Neural-Network` and push the code + this README.
-2.  **Write the Paper:** Start with the **Methodology** section (draw a block diagram of how GAT flows into the Transformer).
-3.  **Publish Pre-print:** Once you have a 4-page draft, upload it to **arXiv** (or a similar pre-print server). This gives you a permanent DOI link to put on your resume, which is a massive "Green Flag" for research recruiters.
-```
